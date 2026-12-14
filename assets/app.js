@@ -242,7 +242,7 @@
       <main class="home-container">
         <section class="hero-section">
           <div class="hero-pill">
-            <span>Mã nguồn mở (MIT) • Đọc trực tiếp Offline &amp; Online • Miễn phí cho cộng đồng</span>
+            <span>Mã nguồn mở giao diện (MIT) • Đọc trực tiếp Offline &amp; Online • Phi thương mại</span>
           </div>
           <h1 class="hero-title">CƠ HỌC LÝ THUYẾT</h1>
           <p class="hero-subtitle">Giáo Trình Cơ Học Toàn Diện &amp; Sách Bài Tập</p>
@@ -262,9 +262,9 @@
 
         <section class="oss-star-banner" aria-label="Ủng hộ dự án mã nguồn mở">
           <div class="oss-star-text">
-            <h3>${ICONS.star} Dự án Mã nguồn mở vì cộng đồng sinh viên Kỹ thuật Việt Nam</h3>
+            <h3>${ICONS.star} Dự án Mã nguồn mở giao diện &amp; công cụ học tập phi thương mại</h3>
             <p>
-              Toàn bộ bộ Ebook thuần HTML này được chia sẻ công khai, miễn phí và không quảng cáo để mọi bạn sinh viên có thể đọc trực tuyến hoặc tải về mở offline bất cứ lúc nào. Nếu tài liệu này giúp ích cho việc học của bạn, hãy tặng dự án <strong>1 ngôi sao (⭐ Star) trên GitHub</strong> để tiếp thêm động lực cho tác giả duy trì và chia sẻ thêm nhiều học liệu mở khác nhé!
+              Mã nguồn giao diện web thuần HTML và công cụ Sticky Notes được mở nguồn (MIT) để mọi sinh viên dễ dàng đọc trực tuyến hoặc dùng offline không quảng cáo. Bản quyền nội dung giáo trình thuộc về <strong>GS. TSKH. Đỗ Sanh &amp; NXB Bách Khoa Hà Nội</strong> (khuyến khích mua sách chính hãng khi có điều kiện). Nếu công cụ này giúp ích cho bạn, hãy tặng dự án <strong>1 ngôi sao (⭐ Star) trên GitHub</strong> nhé!
             </p>
           </div>
           <div class="oss-star-actions">

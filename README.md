@@ -1,6 +1,6 @@
 # Ebook Cơ Học Lý Thuyết (Bản Mã Nguồn Mở Thuần HTML) — GS. TSKH. Đỗ Sanh
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-0284c7?style=flat-square)](LICENSE)
+[![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-0284c7?style=flat-square)](LICENSE)
 [![Format: Pure HTML5 / CSS3 / JS](https://img.shields.io/badge/Format-100%25_HTML_%2F_CSS_%2F_JS-f59e0b?style=flat-square&logo=html5&logoColor=white)](index.html)
 [![Offline Ready](https://img.shields.io/badge/Offline-Double--Click_index.html-10b981?style=flat-square)](index.html)
 [![GitHub Pages](https://img.shields.io/badge/Live-GitHub_Pages-1e293b?style=flat-square&logo=github)](https://wwm100107-creator.github.io/ebook-co-ly-thuyet-open/)
@@ -54,14 +54,34 @@ Số hóa đầy đủ bộ **Giáo trình Cơ học** và **Tuyển tập Sách
 
 ---
 
-## Đóng Góp & Giấy Phép Mã Nguồn Mở
+## Bản Quyền, Giấy Phép & Chính Sách Gỡ Bỏ (Copyright & Takedown Policy)
 
-Dự án được phát hành theo giấy phép **[MIT License](LICENSE)** — bạn hoàn toàn tự do sử dụng, chia sẻ, fork, tùy biến hoặc gửi **Pull Request / Issue** nếu phát hiện lỗi chính tả, lỗi công thức hoặc muốn đóng góp thêm tính năng cho cộng đồng.
+### 1. Phạm vi Giấy phép Mã nguồn mở (MIT License)
+- Giấy phép **[MIT License](LICENSE)** trong kho lưu trữ này **CHỈ áp dụng cho phần mã nguồn phần mềm & giao diện** do tác giả dự án tự xây dựng (bao gồm khung web `index.html`, giao diện `assets/styles.css`, bộ máy tìm kiếm offline `assets/app.js`, và hệ thống ghi chú dán `assets/sticky-notes.js` / `assets/math-symbols.js`).
+- Giấy phép MIT **KHÔNG áp dụng** cho phần nội dung văn bản, công thức, bài tập và hình vẽ nguyên bản của bộ giáo trình.
+
+### 2. Ghi nhận Bản quyền Nội dung & Khuyến khích mua sách chính hãng
+- Toàn bộ bản quyền nội dung học thuật thuộc về **GS. TSKH. Đỗ Sanh**, nhóm đồng tác giả (*Lê Doãn Hồng* – Tuyển tập Sách Bài Tập) và **Nhà Xuất Bản Bách Khoa Hà Nội** (`ISBNE: 978-604-488-764-7`).
+- Dự án được chia sẻ hoàn toàn **phi thương mại**, miễn phí, không thu phí và không gắn quảng cáo nhằm hỗ trợ sinh viên tra cứu học tập.
+- Chúng tôi **khuyến khích các bạn sinh viên mua sách giấy hoặc ebook bản quyền chính hãng** do Nhà Xuất Bản Bách Khoa Hà Nội phát hành để tôn trọng và ủng hộ tác giả cùng đơn vị xuất bản.
+
+### 3. Thông báo Gỡ bỏ Bản quyền (Takedown Policy)
+- Chúng tôi luôn tôn trọng quyền sở hữu trí tuệ của tác giả và đơn vị xuất bản.
+- Nếu tác giả, người đại diện hợp pháp hoặc **Nhà Xuất Bản Bách Khoa Hà Nội** có yêu cầu gỡ bỏ bất kỳ phần nội dung nào thuộc quyền sở hữu của mình, xin vui lòng liên hệ qua:
+  - Mở **GitHub Issue** trực tiếp tại: [https://github.com/wwm100107-creator/ebook-co-ly-thuyet-open/issues](https://github.com/wwm100107-creator/ebook-co-ly-thuyet-open/issues)
+  - Hoặc gửi email tới: `wwm100107@gmail.com`
+- Chúng tôi **cam kết gỡ bỏ toàn bộ nội dung theo yêu cầu ngay lập tức (trong vòng 24 giờ)** kể từ khi tiếp nhận thông báo hợp lệ.
+
+---
+
+## Đóng Góp & Ủng Hộ Dự Án
+
+Mọi đóng góp cải thiện giao diện đọc sách, công cụ **Sticky Notes**, sửa lỗi hiển thị hoặc tối ưu trải nghiệm trên thiết bị di động đều được hoan nghênh qua **Pull Request** hoặc **Issue**.
 
 ### ❤️ Cảm ơn bạn đã ghé thăm!
 
 Nếu dự án mang lại giá trị cho bạn và bạn bè cùng lớp, đừng quên:
 1. Bấm **⭐ Star** repository **[ebook-co-ly-thuyet-open](https://github.com/wwm100107-creator/ebook-co-ly-thuyet-open)** để ủng hộ tinh thần tác giả.
-2. Chia sẻ link đọc trực tuyến cho các bạn sinh viên cùng học môn Cơ Học Lý Thuyết.
+2. Chia sẻ link đọc trực tuyến cho các bạn sinh viên cùng học môn Cơ Học Lý Thuyết và ủng hộ mua sách chính hãng từ NXB Bách Khoa Hà Nội khi có điều kiện.
 
 Chúc bạn học thật tốt và đạt điểm cao! 🚀
