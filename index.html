@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cơ Học Lý Thuyết — Ebook Mở Miễn Phí (GS. TSKH. Đỗ Sanh)</title>
+  <meta name="description" content="Ebook mã nguồn mở Giáo trình Cơ Học Lý Thuyết & Sách Bài Tập — GS. TSKH. Đỗ Sanh (NXB Bách Khoa Hà Nội). Đọc offline bằng file HTML hoặc trực tuyến trên GitHub Pages, tích hợp Sticky Notes gõ công thức & vẽ sơ đồ lực." />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/sticky-notes.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <div class="nav-left">
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Mở menu điều hướng">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+
+        <a href="#/" class="brand-link">
+          <span class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 2v20"/></svg>
+          </span>
+          <span>Cơ Học Lý Thuyết</span>
+        </a>
+
+        <button type="button" id="nav-search-btn" class="nav-search-btn" title="Tìm kiếm toàn văn (Ctrl + K)">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span class="nav-search-label">Tìm kiếm nội dung...</span>
+          <span class="nav-search-kbd">Ctrl K</span>
+        </button>
+      </div>
+
+      <div class="nav-right">
+        <nav id="nav-links" class="nav-links" aria-label="Điều hướng chính"></nav>
+
+        <a
+          href="https://github.com/wwm100107-creator/ebook-co-ly-thuyet-open"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-star-btn"
+          title="Tặng 1 Star ủng hộ dự án mã nguồn mở trên GitHub"
+        >
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span class="nav-star-text">Star GitHub</span>
+        </a>
+
+        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" title="Chuyển chế độ Sáng / Tối"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Mount Point -->
+  <div id="app-root">
+    <div class="loading-state">Đang khởi tạo Ebook Cơ Học Lý Thuyết...</div>
+  </div>
+
+  <!-- Site Footer with GitHub Star Call-to-Action -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-star-cta">
+        <span>⭐ Bạn thấy bộ Ebook mã nguồn mở này hữu ích? Hãy ủng hộ tác giả bằng 1 ngôi sao trên GitHub:</span>
+        <a href="https://github.com/wwm100107-creator/ebook-co-ly-thuyet-open" target="_blank" rel="noopener noreferrer">
+          github.com/wwm100107-creator/ebook-co-ly-thuyet-open →
+        </a>
+      </div>
+      <div class="footer-meta">
+        Giáo trình Cơ học &amp; Sách Bài Tập — GS. TSKH. Đỗ Sanh (NXB Bách Khoa Hà Nội) • Bản số hóa mã nguồn mở (MIT License) phục vụ học tập &amp; nghiên cứu.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offline Full-Text Search Modal -->
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="Tìm kiếm nội dung">
+    <div class="search-modal">
+      <div class="search-input-bar">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="search-modal-input" class="search-modal-input" placeholder="Tìm kiếm định lý, công thức, chương mục (hỗ trợ tiếng Việt không dấu)..." autocomplete="off" />
+        <button type="button" id="search-close-btn" class="theme-toggle-btn" style="width:28px;height:28px;font-size:13px;" title="Đóng (Esc)">✕</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+      <div class="search-footer">
+        <span>↑↓ để di chuyển • Enter để mở • Esc để đóng</span>
+        <span>Tìm kiếm 100% Offline trên 50 trang</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Figure Zoom Lightbox -->
+  <div id="lightbox-backdrop" class="lightbox-backdrop" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+      <img id="lightbox-img" src="" alt="Hình phóng to" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop"></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu di động"></nav>
+
+  <!-- Classic Scripts (100% file:// Offline & GitHub Pages Compatible — Zero ES Module CORS Issues) -->
+  <script src="data/math-glyphs.js"></script>
+  <script src="data/catalog.js"></script>
+  <script src="data/search-index.js"></script>
+  <script src="assets/math-symbols.js"></script>
+  <script src="assets/sticky-notes.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
